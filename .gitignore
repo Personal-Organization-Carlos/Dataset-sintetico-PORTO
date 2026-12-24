@@ -1,0 +1,6 @@
+# Baixados por "python executar.py baixar"
+dados/
+# Arquivos intermediários
+saida/intermediario/
+.venv/
+__pycache__/

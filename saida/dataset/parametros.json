@@ -1,0 +1,119 @@
+{
+  "semente": 42,
+  "trechos": {
+    "palavras_antes": 5,
+    "palavras_depois": 5,
+    "exigir_contexto_completo": true
+  },
+  "amostra": {
+    "trechos_por_livro": 30,
+    "trechos_por_livro_especifico": {},
+    "max_por_pagina": 1,
+    "max_mesma_grafia_por_livro": 2,
+    "max_mesma_grafia_total": 4,
+    "variedade": 1.0,
+    "peso_grafia_nova": 2,
+    "peso_regra_nova": 1
+  },
+  "planilha": {
+    "distancia_para_marcar": 3
+  },
+  "imagens": {
+    "max_caracteres_por_linha": 40,
+    "desfoques": [
+      1.6
+    ],
+    "tamanho_fonte_px": 40,
+    "margem_px": 24,
+    "entrelinha_px": 8
+  },
+  "deteccao": {
+    "tamanho_minimo": 3,
+    "sem_tamanho_minimo_se_contem": [
+      "ſ"
+    ],
+    "profundidade_regras": 4,
+    "regras": {
+      "s_longo": "ſ → s",
+      "ph": "ph → f",
+      "th": "th → t",
+      "rh": "rh → r",
+      "ch_qu": "ch → qu",
+      "ch_c": "ch → c",
+      "y": "y → i",
+      "dupla_ll": "ll → l",
+      "dupla_mm": "mm → m",
+      "dupla_nn": "nn → n",
+      "dupla_tt": "tt → t",
+      "dupla_cc": "cc → c",
+      "dupla_ff": "ff → f",
+      "dupla_pp": "pp → p",
+      "dupla_bb": "bb → b",
+      "dupla_dd": "dd → d",
+      "dupla_gg": "gg → g",
+      "cc_cedilha": "cç → ç",
+      "ct": "ct → t",
+      "pt": "pt → t",
+      "gm": "gm → m",
+      "mn": "mn → n",
+      "til_ao": "aõ → ão",
+      "til_oe": "oẽ → õe",
+      "aens": "aens → ães",
+      "z_final": "z$ → s",
+      "z_intervocalico": "([aeiouáéíóúâêôãõ])z([aeiouáéíóúâêôãõ]) → \\1s\\2",
+      "sc_inicial": "^sc → c",
+      "h_inicial": "^h → ",
+      "ee": "ee → ê",
+      "oo": "oo → ô",
+      "ae_final": "ae$ → ai",
+      "ao_final": "ao$ → au"
+    },
+    "formas_fixas": {
+      "he": "é",
+      "hum": "um",
+      "huma": "uma",
+      "humas": "umas",
+      "huns": "uns"
+    }
+  },
+  "texto": {
+    "idioma": "pt",
+    "substituicoes": {
+      "ʃ": "ſ"
+    }
+  },
+  "porto": {
+    "repositorio": "LIACC/PORTO",
+    "revisao": "1c1bf02c06fba42f10fd5a8ee58a2ddf8856ae83",
+    "arquivos": {
+      "PORTO-part-1-of-8.parquet": "8271b754fcca44cde3a7531c8dd85d7eac48bd72c39058a8ba8deb16dde3a2cb",
+      "PORTO-part-2-of-8.parquet": "f7cec51fada6cd3c56d23029f9d29261a3d9488a7e7d610a59f8d245d652d3ca",
+      "PORTO-part-3-of-8.parquet": "271e2da2e643fcd09259d425aee25dc613be74bcceca8dd304b7b09cd81be40e",
+      "PORTO-part-4-of-8.parquet": "d1982d8c4e2240199206f490f36aeee46f4a56b73af8b4bc1c230091458dc6cb",
+      "PORTO-part-5-of-8.parquet": "a42e3cced863207ba9585e3ae0fb7cc8074cf1f986be66af635f99c345e5806a",
+      "PORTO-part-6-of-8.parquet": "a567f45de3de3f8b1fade1aee8fc42471c77ddf596441b70c70e6c07eff799ae",
+      "PORTO-part-7-of-8.parquet": "468a65eaede97926dff0d89831acdfdcb19517277e0f79896942cc1f64e02a4b",
+      "PORTO-part-8-of-8.parquet": "a7e249a2037842dfd854063a45385f91fafc2093f4e75941f9ee0f71476d3c4f"
+    }
+  },
+  "lexico": {
+    "url_base": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630",
+    "arquivos": {
+      "pt_BR/pt_BR.aff": "21d8ad2a769a60e17e2b5ea4ef11d4d593a58b9e2a82d642ef82d6a4c5523865",
+      "pt_BR/pt_BR.dic": "a38bfb26b68ece2834e79fe83e48d5792652970ace12db89d1b9674bf9933183",
+      "pt_PT/pt_PT.aff": "975a209fcc892cb382fa5f34a28c391a39668661ce373ae071287809c5fcae24",
+      "pt_PT/pt_PT.dic": "e29ba2d7aa8a2ad43e9cb46ac6473064b661545c87002aea90e18899d98d3cc9"
+    },
+    "validacao": [
+      "pt_BR",
+      "pt_PT"
+    ],
+    "norma_moderna": "pt_BR"
+  },
+  "fonte": {
+    "url": "https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz",
+    "sha256_pacote": "7191c669bf38899f73a2094ed00f7b800553364f90e2637010a69c0e268f25d0",
+    "arquivo": "liberation-fonts-ttf-2.1.5/LiberationSerif-Regular.ttf",
+    "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74"
+  }
+}
